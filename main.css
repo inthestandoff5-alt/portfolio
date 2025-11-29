@@ -8,7 +8,7 @@ html {
 
 body {
   margin: 0;
-  background-image: url("./images.jpg");
+  background-image: url("./images1.jpg");
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -170,7 +170,7 @@ p {
 
 .card-con {
   padding: 30px 50px;
-  gap: 110px;
+  gap: 100px;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
